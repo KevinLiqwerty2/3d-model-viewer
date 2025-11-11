@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>3D Model Viewer</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <section id="section-1">
+      <div id="canvas-container"></div>
+      <div id="info">
+        Hold left click to rotate<br>
+        Scroll with two fingers to zoom in or out
+      </div>
+      <div id="title-container">
+        <div id="title">Castle With No Door</div>
+      </div>
+      <div id="arrow-down"></div>
+    </section>
+    <section id="section-2">
+      <div class="section-2-content">
+        <div class="left-column">
+          <div id="background-text">Background</div>
+          <div id="text-content-container">
+            <br><br>
+            <div id="paragraph">
+              I started out by finding a dataset on NYC Open Data titled
+              Runaway and Homeless Youth Shelter Access Report, which
+              had several years of data on how many beds were funded at
+              Youth Shelters, and how many of those were vacant each day
+              of the month. I was surprised to see two specific groups of
+              shelters (TIL and Crisis Shelters) had many vacancies. I
+              decided to look for related data sets and found the Runaway
+              and Homeless Youth Daily Census, which had data on how
+              many Runaway and Homeless Youth were unable to acces
+              shelter beds. In comparing the two datasets I found that
+              despite the vacancies recorded on the first data set, many
+              youths were unable to access shelter beds.
+            </div>
+            <br><br>
+            <div id="second-paragraph">
+              The shelter vacancies data was recorded per day, per shelter,
+              while the shelter access data was per month, so I needed to
+              equate them, by finding the average vacancies per month in
+              the first data set, and the average number of youth unable to
+              access shelters per month in the second set. I did this for a
+              year and a half of data (July 2023 to December 2024)
+              because it seemed there had been some dramatic changes,
+              then graphed the two averaged per month data sets together.
+              The graph result guided my sculptural outcome.
+            </div>
+          </div>
+        </div>
+        <div class="right-column">
+          <div id="development-text">Development</div>
+          <br><br>
+          <div id="second-image-container">
+            <img src="images/Asset 4.svg" alt="Asset 4">
+          </div>
+          <br><br>
+          <div id="image-container">
+            <img src="images/Asset 1.svg" alt="Asset 1">
+          <br><br><br>
+          </div id="third-image-container">
+            <img src="images/Asset 2.svg" alt="Asset2">
+        </div>
+        </div>
+      </div>
+    </section>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+
+body { 
+  margin: 0; 
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden; /* To prevent horizontal scrollbars */
+}
+
+section {
+  width: 100vw;
+  position: relative;
+}
+
+#section-1 {
+  height: 100vh;
+  background-color: white;
+}
+
+#section-2 {
+  min-height: 100vh; /* Allow section-2 to grow */
+  background-color: white;
+  padding-bottom: 150px; /* Add padding to the bottom */
+}
+
+#canvas-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+canvas { 
+  display: block; 
+}
+
+#info {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: black;
+  font-size: 12pt;
+  z-index: 10;
+}
+
+
+#title-container {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  z-index: 10;
+}
+
+#title {
+  color: black;
+  font-size: 48pt;
+  font-weight: 900;
+}
+
+#arrow-down {
+  position: absolute;
+  bottom: 40px;
+  right: 100px;
+  width: 10px;
+  height: 30px;
+  background-color: black;
+  z-index: 10;
+}
+
+#arrow-down::after {
+  content: '';
+  position: absolute;
+  left: -15px;
+  bottom: -20px;
+  width: 0;
+  height: 0;
+  border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+  border-top: 20px solid black;
+}
+
+.section-2-content {
+  display: flex;
+  padding-top: 125px;
+  padding-left: 20px;
+}
+
+.left-column {
+  width: 50%;
+}
+
+.right-column {
+  width: 50%;
+  padding-left: 20px;
+}
+
+#background-text {
+  color: black;
+  font-size: 24pt;
+  font-weight: 700;
+  text-align: left;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease-in-out;
+}
+
+#development-text {
+  color: black;
+  font-size: 24pt;
+  font-weight: 700;
+  text-align: left;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease-in-out;
+}
+
+#text-content-container {
+  width: 80%; /* Adjusted width for paragraphs */
+}
+
+#paragraph, #second-paragraph { /* Apply styles to both paragraphs */
+  width: 100%;
+  font-size: 12pt;
+  font-weight: 400;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease-in-out;
+  line-height: 20pt;
+}
+
+#image-container, #second-image-container {
+  width: 175%;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease-in-out;
+  margin-top: 20px;
+}
+
+#third-image-container {
+  width: 150%;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease-in-out;
+  margin-top: 20px;
+}
+
+#image-container img, #second-image-container img, #third-image-container {
+  max-width: 50%; /* Make image half size */
+  height: auto;
+  display: block;
+}
+
+#background-text.visible,
+#development-text.visible,
+#paragraph.visible,
+#second-paragraph.visible,
+#image-container.visible,
+#second-image-container.visible {
+  opacity: 1;
+  visibility: visible;
+}
